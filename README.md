@@ -1,5 +1,6 @@
 ### Hi there 👋, My name is Janek
-#### Student of computer science  at the Nicolaus Copernicus University in Torun.
+
+Computer Science Engineer, graduate of the Nicolaus Copernicus University in Toruń
 
 In addition to computer science, I am very fond of music, Lego and the Star Wars universe.
 
