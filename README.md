@@ -1,6 +1,8 @@
 ### Hi there 👋, My name is Janek
 
-Computer Science Engineer, graduate of the Nicolaus Copernicus University in Toruń
+### 💻 Junior Developer at ecom.software
+
+### Computer Science Engineer, graduate of the Nicolaus Copernicus University in Toruń
 
 In addition to computer science, I am very fond of music, Lego and the Star Wars universe.
 
